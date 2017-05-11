@@ -211,24 +211,24 @@ The entire program is reproduced below so you can just copy and paste if you wan
     const password = process.env.TWIG_API_PASSWORD;
     const twigletName = escape('twiglet for event api demo');
 
-        /**
-         * Login and keep the cookie.
-         *
-         * @returns RequestPromise.
-         */
-        function login() {
-          const options = {
-            body: {
-              email,
-              password,
-            },
-            jar: true, // this keeps the cookie in request-promise
-            json: true,
-            method: 'POST',
-            uri: `${api}/login`,
-          };
-          return rp(options);
-        }
+    /**
+    * Login and keep the cookie.
+    *
+    * @returns RequestPromise.
+    */
+    function login() {
+      const options = {
+        body: {
+          email,
+          password,
+        },
+        jar: true, // this keeps the cookie in request-promise
+        json: true,
+        method: 'POST',
+        uri: `${api}/login`,
+      };
+      return rp(options);
+    }
 
 
     /**
