@@ -185,7 +185,7 @@ There are not going to be a lot of differences between this one and the one befo
         return firedNode;
       });
       return login()
-      .then(() => patchTwiglet('initial commit', newLinks, newNodes))
+      .then(() => patchTwiglet('employee movement', newLinks, newNodes))
       .then(() => createEvent('Ben was fired'))
       .then(() => console.log('success! second commit and event pushed')); // eslint-disable-line no-console
     }
@@ -359,7 +359,7 @@ The entire program is reproduced below so you can just copy and paste if you wan
         return firedNode;
       });
       return login()
-      .then(() => patchTwiglet('initial commit', newLinks, newNodes))
+      .then(() => patchTwiglet('employee movement', newLinks, newNodes))
       .then(() => createEvent('Ben was fired'))
       .then(() => console.log('success! second commit and event pushed')); // eslint-disable-line no-console
     }
